@@ -1,0 +1,26 @@
+{
+  "name": "my-first-plugin",
+  "displayName": "Мой первый плагин",
+  "description": "Плагин показывает приветственное сообщение",
+  "version": "1.0.0",
+  "author": "Твое Имя",
+  "publisher": "mycompany",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:myplugin.hello"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "myplugin.hello",
+        "title": "Показать приветствие"
+      }
+    ]
+  }
+}
